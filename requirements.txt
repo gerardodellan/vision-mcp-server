@@ -1,0 +1,3 @@
+# Only the MCP server entrypoint needs a dependency.
+# The tools, backends, offline demo, and tests are pure standard library.
+mcp>=1.2.0
